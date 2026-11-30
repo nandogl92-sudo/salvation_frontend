@@ -50,7 +50,7 @@ export default defineConfig(() => {
       },
     },
     server: {
-      allowedHosts: ['sunsetbegins.info', 'www.sunsetbegins.info'],
+      allowedHosts: ['frizeplay.com', 'www.frizeplay.com'],
       // El navegador llama al mismo origen (puerto 4000). Vite reenvía la API al backend.
       proxy: {
         '/users': { target: apiProxy, changeOrigin: true },
