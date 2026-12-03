@@ -19,7 +19,7 @@ const PAY_METHODS: { id: PayMethod; label: string }[] = [
 
 const digitsOnly = (value: string): string => value.replace(/\D/g, '')
 
-const TOURNAMENT_CUTOFF_DAY = 7
+const TOURNAMENT_CUTOFF_DAY = 1
 
 const tournamentLabel = (): string => new Intl.DateTimeFormat('es-ES', {
   timeZone: 'Europe/Madrid',
